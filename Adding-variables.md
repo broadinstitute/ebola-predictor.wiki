@@ -1,0 +1,1 @@
+How to use the add_var script
