@@ -1,5 +1,5 @@
 Exhaustive model generation can take a long time on a single machine, so a job generation/
-launching system is provided to run these tasks on HPC clusters.
+launching system is provided to run these tasks on HPC clusters using [LSF](http://www-03.ibm.com/systems/platformcomputing/products/lsf/).
 
 As a preparation step, clean all previous job files:
 
