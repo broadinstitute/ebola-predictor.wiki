@@ -1,6 +1,6 @@
-**1) SINGLE TRAINING/TESTING RUN**
+**SINGLE TRAINING/TESTING RUN**
 
-create training/testing sets, impute missing values, train predictor,
+Create training/testing sets, impute missing values, train predictor,
 evaluate predictor:
 
 ```
