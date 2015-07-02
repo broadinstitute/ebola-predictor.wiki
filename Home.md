@@ -15,6 +15,9 @@ Exporting models
 * [iOS](iOS)
 
 Advanced
+* [Plotting models](Plotting-models)
+* [Adding variables](Adding-variables)
+* [PCA transformation](PCA-transformation)
 * [Packing models](Packing-models)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
