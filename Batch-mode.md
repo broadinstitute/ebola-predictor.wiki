@@ -1,5 +1,3 @@
-**2) BATCH MODE**
-
 It is often the case we need to get a sense of the overall performance of the predictor 
 when generating many different copies of training/testing sets. This can be achieved by
 the provided batch mode. The first step in the batch mode consists in generating a 
