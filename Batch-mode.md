@@ -36,3 +36,16 @@ The evaluation over all testing sets and summary statistics can be obtained with
 ```
 python eval.py -p nnet -m report
 ```
+
+**2.1) BATCH MODE WITH CUSTOM MODEL NAME and LOCATION**
+
+The batch mode scripts allow to set the name of the model being trained/tested, as well
+as the location where the generated files will be stored. By model, here it is understood
+the collection of predictive variables set in the data/variables.txt file. These parameters
+are specified with the -N and -B arguments in the init, train, and eval scripts:
+
+```
+python init.py -B /Users/andres/Temp/test -N simple -n 10 -s 0 -m amelia
+python train.py -B /Users/andres/Temp/test -N simple nnet
+python eval.py -B /Users/andres/Temp/test -N simple -p nnet -m report
+```
