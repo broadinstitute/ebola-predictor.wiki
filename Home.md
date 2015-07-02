@@ -13,7 +13,7 @@ Quick guides
 
 Step-by-step Tutorial
 * [1. Preparing data](Training-and-testing-models)
-* [2. Defining models](2.-Defining-models)
+* [2. Creating sets](2.-Creating-sets)
 * [3. Training models](3.-Training-models)
 * [4. Testing models](4.-Testing-models)
 * [5. Plotting results](5.-Plotting-results)
