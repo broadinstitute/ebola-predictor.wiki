@@ -17,7 +17,7 @@ Exporting models
 Advanced
 * [Plotting models](Plotting-models)
 * [Running MINE](Running-MINE)
-* [Describing variables](Describing variables)
+* [Plotting variables](Plotting variables)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Packing models](Packing-models)
