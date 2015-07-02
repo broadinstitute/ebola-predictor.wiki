@@ -11,9 +11,13 @@ Quick guides
 * [Packing models](Packing-models)
 * [Running MINE](Running-MINE)
 
-Detailed Tutorials
-* [Training options](Training-and-testing-models)
-* [Testing options](Testing-options)
+Step-by-step Tutorial
+* [1. Preparing data](Training-and-testing-models)
+* [2. Defining models](2.-Defining-models)
+* [3. Training models](3.-Training-models)
+* [4. Testing models](4.-Testing-models)
+* [5. Plotting results](5.-Plotting-results)
+* [6. Batch options](6.-Batch-options)
 
 Exporting models
 * [Android](Android)
