@@ -6,13 +6,14 @@ Quick guides
 * [Basic usage](Basic-Usage)
 * [Batch mode](Batch-mode)
 * [LSF jobs](LSF-jobs)
-
-Detailed Tutorials
-* [Training & testing models](Training-and-testing-models)
 * [Plotting models](Plotting-models)
 * [Plotting variables](Plotting variables)
 * [Packing models](Packing-models)
 * [Running MINE](Running-MINE)
+
+Detailed Tutorials
+* [Training options](Training-and-testing-models)
+* [Testing options](Testing-options)
 
 Exporting models
 * [Android](Android)
