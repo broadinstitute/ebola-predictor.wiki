@@ -4,6 +4,6 @@ Welcome to the ebola-predictor wiki!
 
 Quick guides
 * [Basic usage](Basic-Usage)
-* [Batch mode](batch)
+* [Batch mode](Batch-mode)
 * [LSF jobs](lsf)
 
