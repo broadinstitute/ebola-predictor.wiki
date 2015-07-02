@@ -7,6 +7,9 @@ Quick guides
 * [Batch mode](Batch-mode)
 * [LSF jobs](LSF-jobs)
 
+Detailed Tutorials
+* [Training & testing models](Training-and-testing-models)
+
 Exporting models
 * [Android](Android)
 * [iOS](iOS)
