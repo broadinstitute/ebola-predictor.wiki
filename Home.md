@@ -1,6 +1,6 @@
 Welcome to the ebola-predictor wiki!
 
-[Setting up](config)
+[Setting up](Setting-up)
 
 Quick guides
 * [Basic usage](Basic-Usage)
