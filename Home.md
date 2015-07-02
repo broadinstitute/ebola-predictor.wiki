@@ -15,5 +15,6 @@ Exporting models
 * [iOS](iOS)
 
 Advanced
+* [Packing models](Packing-models)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
