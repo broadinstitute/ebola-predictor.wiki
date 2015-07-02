@@ -7,3 +7,10 @@ Quick guides
 * [Batch mode](Batch-mode)
 * [LSF jobs](LSF-jobs)
 
+Exporting models
+* [Android](Android)
+* [iOS](iOS)
+
+Advanced
+* [Custom modules](Custom-modules)
+* [Custom predictors](Custom-predictors)
