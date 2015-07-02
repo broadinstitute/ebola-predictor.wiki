@@ -1,4 +1,4 @@
-Welcome to the ebola-predictor wiki!
+This wiki covers several elements of the Predictor Pipeline, ranging from quick guides to perform basic training/testing, to in-depth discussions of advanced functionality.
 
 [Setting up](Setting-up)
 
@@ -17,6 +17,7 @@ Exporting models
 Advanced
 * [Plotting models](Plotting-models)
 * [Running MINE](Running-MINE)
+* [Describing variables](Describing variables)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Packing models](Packing-models)
