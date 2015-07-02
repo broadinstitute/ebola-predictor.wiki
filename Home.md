@@ -9,17 +9,17 @@ Quick guides
 
 Detailed Tutorials
 * [Training & testing models](Training-and-testing-models)
+* [Plotting models](Plotting-models)
+* [Plotting variables](Plotting variables)
+* [Packing models](Packing-models)
+* [Running MINE](Running-MINE)
 
 Exporting models
 * [Android](Android)
 * [iOS](iOS)
 
 Advanced
-* [Plotting models](Plotting-models)
-* [Plotting variables](Plotting variables)
 * [Adding variables](Adding-variables)
-* [Running MINE](Running-MINE)
 * [PCA transformation](PCA-transformation)
-* [Packing models](Packing-models)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
