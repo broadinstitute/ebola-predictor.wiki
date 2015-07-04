@@ -93,4 +93,22 @@ where the models subfolder inside the predictor's root folder is used as default
 
 ### Aggregated ROC curve
 
-How to use aggregated_roc.py
+The aggregated_roc.py generates ROC curves that aggregate all models and all training/testing iterations within each model for each prediction algorithm. This script does not require a ranking file, it simply uses the available model information.
+
+```bash
+aggregated_roc.py [-h] [-B BASE_DIR] [-pdf PDF_FILE] [-x EXCLUDE]
+                       [-op OPACITY] [-col COLUMNS] [-i INTERVAL]
+```
+
+* -B, --base_dir: Base folder containing the models subfolder with the training and testing data of all models to include to generate ROC plots for.
+* -pdf, --pdf_file: The output pdf file with the resulting ROC plots.
+* -x, --exclude: List of predictors to exclude from plots
+* -op, --opacity: Opacity of data points (between 0 and 255)
+* -col, --columns: Number of label columns, 0 for no labels
+* -i, --interval: Picks one model for the aggregated ROC curve for every interval models.
+
+This script can take long time to run if there are many models, so the interval parameter can be set to use only a fraction of all models:
+
+```bash
+python utils/aggregated_roc.py -pdf out/rocs.pdf -i 10
+```
