@@ -73,10 +73,23 @@ ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
                     [-col COLUMNS]
 ```
 
+* -mode, --index_mode: The indexing mode used to group data points, either PRED (predictor) or IMP (imputation). In the predictor mode, the models are grouped by the predictor algorithm, while in the imputation mode, the are grouped by the imputation algorithm, which needs to be indicated in the path of the model data.
+* -B, --base_dir: Base folder containing the models subfolder with the training and testing data of all models to include to generate ROC plots for.
+* -rank, --ranking_file: The ranking file generated with rank_models.py
+* -pdf, --pdf_file: The output pdf file with the resulting ROC plots.
+* -pred, --pred_file: The Area Under the Curve (AUC) for each model with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
+* -extra, --extra_tests: Additional strings used as extra test to include a model in the ROC plot, these are searched in the model's path.
+* -x, --exclude: List of predictors to exclude from plots
+* -op, --opacity: Opacity of data points (between 0 and 255)
+* -col, --columns: Number of label columns, 0 for no labels
+
+An example of use would be:
 
 ```bash
 python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf -pred out/predictors-auc.tsv
 ```
+
+where the models subfolder inside the predictor's root folder is used as default.
 
 ### Aggregated ROC curve
 
