@@ -1,6 +1,6 @@
 ## Plotting rankings
 
-The output of the rank_models.py script is a file that stores a ranking of a group of predictive models, defined by the input variables and the prediction algorithm. The average F1-score of the model and the standard deviation is also available:
+The output of the rank_models.py script is a file that stores a ranking of a group of predictive models, defined by the input variables and the prediction algorithm. The average [F1-score](https://en.wikipedia.org/wiki/F1_score) of the model and the standard deviation is also available:
 
 ```text
 ...
@@ -25,8 +25,8 @@ ranking_scatter.py  [-h] [-mode INDEX_MODE] [-rank RANKING_FILE]
 * -rank, --ranking_file: The ranking file generated with rank_models.py
 * -pdf, --pdf_file: The output pdf file with the resulting scatter plot.
 * -extra, --extra_tests: Additional strings used as extra test to include a model in the scatter plot, these are searched in the model's path.
-* -pred, --pred_file: A clean up version of the ranking is saved into this file in tsv format.
-* -count, --count_file: This file contains the counts each input variable appears in all the ranked models.
+* -pred, --pred_file: A clean up version of the ranking is saved into this file in tsv format, only including the models with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
+* -count, --count_file: This file contains the counts each input variable appears in all the ranked models with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
 * -op, --opacity: Opacity of data points (between 0 and 255)
 * -col, --columns: Number of label columns, 0 for no labels
 * -r, --radius: Radius of data points, if 0 the radius is proportional to the number of variables in the model.
@@ -64,8 +64,18 @@ only the models generated with the df10,t50 parameters will be included in the r
 
 ### Ranking ROC
 
+The average [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic) for all the runs of a single model can be generated with the eval.py script, but to get a comparative plot of all the ROC curves for models with mean F1 score above 0.9, the ranking_roc.py script can be used. This script combines all the training iterations of each model listed in the ranking file, so the resulting ROC for a single model contains all predictions. Because the ROC for each model's run need to be evaluated, the training data inside needs to be available inside the models subfolder in the specified base folder:
+
 ```bash
-python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf -pred out/predictors-auc.tsv -f1 90
+ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
+                    [-rank RANKING_FILE] [-pdf PDF_FILE] [-pred PRED_FILE]
+                    [-extra EXTRA_TESTS] [-x EXCLUDE] [-op OPACITY]
+                    [-col COLUMNS]
+```
+
+
+```bash
+python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf -pred out/predictors-auc.tsv
 ```
 
 ### Aggregated ROC curve
