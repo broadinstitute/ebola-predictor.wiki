@@ -64,7 +64,9 @@ only the models generated with the df10,t50 parameters will be included in the r
 
 ### Ranking ROC
 
-How to use ranking_roc.py
+```bash
+python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf -pred out/predictors-auc.tsv -f1 90
+```
 
 ### Aggregated ROC curve
 
