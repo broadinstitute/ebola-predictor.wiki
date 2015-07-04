@@ -3,11 +3,13 @@
 The output of the rank_models.py script is a file that stores a ranking of a group of predictive models, defined by the input variables and the prediction algorithm. The average F1-score of the model and the standard deviation is also available:
 
 ```text
+...
 202/3066 ./models/169 scikit_lreg PCR,TEMP,Cr_1,HRATE,DIARR 0.89625 0.11363146826
 203/3066 ./models/423 nnet PCR,TEMP,AlkPhos_1,Cr_1,HRATE,DIARR,VOMIT 0.89625 0.11363146826
 204/3066 ./models/423 scikit_lreg PCR,TEMP,AlkPhos_1,Cr_1,HRATE,DIARR,VOMIT 0.89625 0.11363146826
 205/3066 ./models/468 scikit_lreg PCR,TEMP,AST_1,AlkPhos_1,Cr_1,TCo2_1,DIARR,WEAK 0.896242063492 0.13249130096
 206/3066 ./models/81 nnet PCR,AST_1,Cr_1,DIARR 0.895964285714 0.144760004859
+...
 ```
 
 This information can be parsed by the ranking_scatter.py script to generate a scatter plot from it:
@@ -30,26 +32,35 @@ ranking_scatter.py  [-h] [-mode INDEX_MODE] [-rank RANKING_FILE]
 * -r, --radius: Radius of data points, if 0 the radius is proportional to the number of variables in the model.
 * -x, --exclude: List of predictors to exclude from plots
 
+The ranking_scatter.py script also requires the files data/predictors.txt, data/imputation.txt, and data/alias.txt, where the meta information of the prediction algorithms, imputation methods, and variable aliases are stored.
 
-This script needs the files predictors.txt, imputation.txt, and alias.txt in the data folder
-
-When many models are generated using the batch mode or the job submission system, where each model corresponds to a different selection of algorithm parameters or a different selection of input variables, it is useful to generate plots that give an idea of how these models compare with each other in terms of various performance measures. The pipeline provides an number of scripts to generate these kind of plots.
-
-### Ranking models
-
-The ranking_scatter script is useful to generate a scatter plot representation of a large ensemble of models generated using the batch mode, either locally or through LSF jobs.
-
-
-* PREDICTORS mode
+The PRED mode should be used when we need a scatter plot where data points are grouped by prediction algorithm, an example of use would be:
 
 ```bash
 python utils/ranking_scatter.py -mode PRED -rank out/ranking-pcr.txt -pdf out/ranking-pcr.pdf
 ```
 
-* IMPUTATION mode
+where the ranking is stored in out/ranking-pcr.txt, and the resulting scatter plot is saved to out/ranking-pcr.pdf.
+
+The IMP mode requires additional information in the ranking file indicating the imputation method and its parameters:
+
+```text
+...
+30/486 .models/amelia/t65/df5/models/157 nnet PCR,TEMP,AlkPhos_1,TCo2_1,WEAK 0.89832967033 0.208233274224
+31/486 .models/mice/t80/df10/models/157 lreg PCR,TEMP,AlkPhos_1,TCo2_1,WEAK 0.897609243697 0.146509692775
+32/486 .models/hmisc/t50/df1/models/51 scikit_svm PCR,TEMP,AST_1,VOMIT 0.896658730159 0.146638114591
+33/486 .models/mice/t50/df1/models/51 nnet PCR,TEMP,AST_1,VOMIT 0.895829365079 0.143090706794
+34/486 .models/mice/t80/df10/models/157 nnet PCR,TEMP,AlkPhos_1,TCo2_1,WEAK 0.895710784314 0.101652999997
+...
+```
+
+In the example above, the path to the models stores the imputation method (amelia, mice, hmisc) and different combination of parameters (t65, df5, df10, and so on). The points in the scatter plot will be grouped by imputation method, while one can use the parameter information to show only specific combinations. In the following example:
+
 ```bash
 python utils/ranking_scatter.py -mode IMP -rank out/ranking-imputation-pcr.txt -pdf out/ranking-imputation-pcr.pdf -extra df10,t50 -r 30 -col 3
 ```
+
+only the models generated with the df10,t50 parameters will be included in the resulting plot.
 
 ### Ranking ROC
 
