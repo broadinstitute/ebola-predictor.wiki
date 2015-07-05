@@ -20,6 +20,7 @@ Step-by-step Tutorial
 * [6. Batch options](6.-Batch-options)
 
 Advanced
+* [Other performance metrics](Other-performance-metrics)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Custom modules](Custom-modules)
