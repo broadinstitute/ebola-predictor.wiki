@@ -19,12 +19,12 @@ Step-by-step Tutorial
 * [5. Plotting results](5.-Plotting-results)
 * [6. Batch options](6.-Batch-options)
 
-Exporting models
-* [Android](Android)
-* [iOS](iOS)
-
 Advanced
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
+
+Exporting models
+* [Android](Android)
+* [iOS](iOS)
