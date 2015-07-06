@@ -2,7 +2,7 @@ This wiki covers several elements of the Predictor Pipeline, ranging from quick 
 
 [Setting up](Setting-up)
 
-Quick guides
+###Quick guides
 * [Basic usage](Basic-Usage)
 * [Batch mode](Batch-mode)
 * [LSF jobs](LSF-jobs)
@@ -11,7 +11,7 @@ Quick guides
 * [Packing models](Packing-models)
 * [Running MINE](Running-MINE)
 
-Step-by-step Tutorial
+###Step-by-step Tutorial
 * [1. Preparing data](1.-Preparing-data)
 * [2. Creating sets](2.-Creating-sets)
 * [3. Training models](3.-Training-models)
@@ -19,13 +19,13 @@ Step-by-step Tutorial
 * [5. Plotting results](5.-Plotting-results)
 * [6. Batch options](6.-Batch-options)
 
-Advanced
+###Advanced
 * [Aggregated scores](Aggregated scores)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
 
-Exporting models
+###Exporting models
 * [Android](Android)
 * [iOS](iOS)
