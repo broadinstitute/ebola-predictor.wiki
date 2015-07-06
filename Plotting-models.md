@@ -85,7 +85,7 @@ ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 An example of use would be:
 
 ```bash
-python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf -pred out/predictors-auc.tsv
+python utils/ranking_roc.py -mode PRED -rank out/ranking-pcr.txt -pdf out/roc-over90-pcr.pdf
 ```
 
 where the models subfolder inside the predictor's root folder is used as default.
