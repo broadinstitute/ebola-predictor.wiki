@@ -1,0 +1,30 @@
+Using the batch mode one can generate several parametrizations of the same model, and in situations where the testing set for each parametetrization is small, it could be useful to aggregate all the predictions in a single vector to compare it with the corresponding observed values. This larger testing set can then be used to evaluate different classification measures. The aggregated_scores.py script allows to do this: 
+
+```bash
+aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
+                          [-rank RANKING_FILE] [-out OUTPUT_FILE]
+                          [-s SCORES] [-extra EXTRA_TESTS] [-x EXCLUDE]
+```
+
+* -mode, --index_mode: Indexing mode, either PRED or IMP
+* -B, --base_dir: Base folder
+* -rank, --ranking_file: Ranking file
+* -out, --output_file: Output file
+* -s, --scores: List of scores to compute
+* -extra, --extra_tests: Extra tests to include a prediction in the plot, comma separated
+* -x, --exclude: Predictors to exclude from analysis
+
+An example of use would be:
+
+```bash
+python utils/aggregated_scores.py -mode PRED -rank out/ranking-nopcr.txt -out out/predictors-over90-scores-nopcr.tsv
+```
+
+The supported scores are the following:
+
+* [Precision](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_score.html)
+* [Recall](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.recall_score.html)
+* [F1-score](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html)
+* [Brier score](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html)
+* [AUC score](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
+
