@@ -10,14 +10,14 @@ aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -B, --base_dir: Base folder
 * -rank, --ranking_file: Ranking file
 * -out, --output_file: Output file
-* -s, --scores: List of scores to compute
+* -s, --scores: List of scores to compute, comma separated and from: precision, recall, f1, brier, auc
 * -extra, --extra_tests: Extra tests to include a prediction in the plot, comma separated
 * -x, --exclude: Predictors to exclude from analysis
 
 An example of use would be:
 
 ```bash
-python utils/aggregated_scores.py -mode PRED -rank out/ranking-nopcr.txt -out out/predictors-over90-scores-nopcr.tsv
+python utils/aggregated_scores.py -mode PRED -rank out/ranking-nopcr.txt -out out/predictors-over90-scores-nopcr.tsv -s f1,auc
 ```
 
 The supported scores are the following:
