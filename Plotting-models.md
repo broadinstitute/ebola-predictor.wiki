@@ -68,7 +68,7 @@ The average [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_charact
 
 ```bash
 ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
-                    [-rank RANKING_FILE] [-pdf PDF_FILE] [-pred PRED_FILE]
+                    [-rank RANKING_FILE] [-pdf PDF_FILE]
                     [-extra EXTRA_TESTS] [-x EXCLUDE] [-op OPACITY]
                     [-col COLUMNS]
 ```
@@ -77,7 +77,6 @@ ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -B, --base_dir: Base folder containing the models subfolder with the training and testing data of all models to include to generate ROC plots for.
 * -rank, --ranking_file: The ranking file generated with rank_models.py
 * -pdf, --pdf_file: The output pdf file with the resulting ROC plots.
-* -pred, --pred_file: The Area Under the Curve (AUC) for each model with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
 * -extra, --extra_tests: Additional strings used as extra test to include a model in the ROC plot, these are searched in the model's path.
 * -x, --exclude: List of predictors to exclude from plots
 * -op, --opacity: Opacity of data points (between 0 and 255)
