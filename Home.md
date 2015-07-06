@@ -27,5 +27,6 @@ This wiki covers several elements of the Predictor Pipeline, ranging from quick 
 * [Custom predictors](Custom-predictors)
 
 ###Exporting models
+We use [Kivy](http://kivy.org/) to export selected predictors as mobile apps for Android and iOS.
 * [Android](Android)
 * [iOS](iOS)
