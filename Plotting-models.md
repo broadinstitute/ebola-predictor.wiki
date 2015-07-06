@@ -79,6 +79,7 @@ ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -pdf, --pdf_file: The output pdf file with the resulting ROC plots.
 * -extra, --extra_tests: Additional strings used as extra test to include a model in the ROC plot, these are searched in the model's path.
 * -x, --exclude: List of predictors to exclude from plots
+* -w, --weight: Line weight
 * -op, --opacity: Opacity of data points (between 0 and 255)
 * -col, --columns: Number of label columns, 0 for no labels
 
