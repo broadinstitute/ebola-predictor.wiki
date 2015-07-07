@@ -42,3 +42,27 @@ The directory containing the app files is specified with the argument --dir, whi
 
 The build options are either release or debug. The app can be installed directly if build in debug mode, by using the following argument "debug installd" (don't forget the quotation marks). 
 
+4) Sign Android app
+
+First of all, create the keystore:
+
+```bash
+keytool -genkey -v -keystore ./ebolacare.keystore -alias ebolacare -keyalg RSA -keysize 2048 -validity 10000
+```
+
+and enter passwords for the store and the key (they can be the same). This step is required only once.
+
+Then sign the package:
+
+```bash
+jarsigner -verbose -keystore ebolacare.keystore -storepass <PASSWORD> -keypass <PASSWORD> EbolaCARE-<VERSION>-release-unsigned.apk ebolacare
+```
+
+and finally align the package to produce the one ready to upload to the Google Play store:
+
+```bash
+zipalign -v 4 EbolaCARE-<VERSION>-release-unsigned.apk EbolaCARE-<VERSION>-release-ready.apk
+```
+
+
+
