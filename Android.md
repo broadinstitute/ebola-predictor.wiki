@@ -1,4 +1,6 @@
-###Preparation 
+###Preparation
+
+These instructions assume you are on Linux (tested on Ubuntu 12.04) when building Android apps.
 Start by [kivy](http://kivy.org) and install [python for android](https://github.com/kivy/python-for-android), as detailed in [this guide](http://kivy.org/docs/guide/packaging-android.html#packaging-your-application-into-apk).
 
 Build the default distribution with the following command:
@@ -9,12 +11,16 @@ Build the default distribution with the following command:
 
 Before building the distribution, do the following:
 
-1 Uninstal lapack (otherwise numpy will try to add it)
-2 Need the recipe for kivy master. Edit recipes/kivy/recipe.sh like so:
+1. Uninstall the lapack package (otherwise numpy will try to add it)
+2. Need the recipe for kivy master. Edit recipes/kivy/recipe.sh like so:
+
+```text
 VERSION_kivy=${VERSION_kivy:-master}
-3 Install newer Cython:
-https://github.com/kivy/python-for-android/issues/306
-4 No need to set the P4A_kivy_DIR environment variable if the python-for-android and kivy repos are inside the same parent folder
+```
+
+3. Install newer Cython: https://github.com/kivy/python-for-android/issues/306
+
+4. No need to set the P4A_kivy_DIR environment variable if the python-for-android and kivy repos are inside the same parent folder
 
 ###Package models 
 
@@ -36,7 +42,13 @@ For example:
 
 Note that the models folder needs to contain a file named ranking.txt resulting from running rank_models.py. Also, only the nnet or lreg predictors can be used, since the ones based on scikit-learn need the fortran compiler to work for android, and this is [quite difficult](http://stackoverflow.com/questions/22544990/compiling-scipy-to-android-has-it-been-done-any-help-on-how-to-compile-the-fo) to get to work properly.
 
-3) Build app for android
+###Build app
+
+The build.py script does all the steps for you:
+
+
+
+###Android
 
 ```bash
 ./build.py --dir ebolacare --build release 
