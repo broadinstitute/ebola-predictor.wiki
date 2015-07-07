@@ -53,7 +53,7 @@ build.py [-h] [-d DIR] [-b BUILD]
 * -d, --dir: Directory containing the app source code and other resources
 * -b, --build: Build options, need to be enclosed in quotation marks if they more than one
 
-##Building Android apps
+####Building Android apps
 
 ```bash
 ./build.py --dir ebolacare --build release 
@@ -63,7 +63,7 @@ The directory containing the app files is specified with the argument --dir, whi
 
 The build options are either release or debug. The app can be installed directly if build in debug mode, by using the following argument "debug installd" (don't forget the quotation marks). 
 
-##Signing Android apps
+####Signing Android apps
 
 First of all, create the keystore:
 
