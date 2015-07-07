@@ -1,6 +1,5 @@
-1) First, install python for android and kivy
-
-http://kivy.org/docs/guide/packaging-android.html#packaging-your-application-into-apk
+###Preparation 
+Start by [kivy](http://kivy.org) and install [python for android](https://github.com/kivy/python-for-android), as detailed in [this guide](http://kivy.org/docs/guide/packaging-android.html#packaging-your-application-into-apk).
 
 Build the default distribution with the following command:
 
@@ -9,34 +8,38 @@ Build the default distribution with the following command:
 ```
 
 Before building the distribution, do the following:
-1. Uninstal lapack (otherwise numpy will try to add it)
-2. Need the recipe for kivy master. Edit recipes/kivy/recipe.sh like so:
-VERSION_kivy=${VERSION_kivy:-master}
-3. Install newer Cython:
-https://github.com/kivy/python-for-android/issues/306
-4. No need to set the P4A_kivy_DIR environment variable if the python-for-android and kivy repos are inside the same parent folder
 
-2) Extract the models to package in the app
+1 Uninstal lapack (otherwise numpy will try to add it)
+2 Need the recipe for kivy master. Edit recipes/kivy/recipe.sh like so:
+VERSION_kivy=${VERSION_kivy:-master}
+3 Install newer Cython:
+https://github.com/kivy/python-for-android/issues/306
+4 No need to set the P4A_kivy_DIR environment variable if the python-for-android and kivy repos are inside the same parent folder
+
+###Package models 
+
+Extract the models to package in the app using the extract.py script:
 
 ```bash
 extract.py [-h] [-d DIR] [-m MODELS] [-p PRED]
 ```
-* -h, --help            show this help message and exit
-* -d DIR, --dir DIR     App directory
-* -m MODELS, --models MODELS
-                        List of folders storing the ranked models
-* -p PRED, --pred PRED  Predictor to use
+
+* -d, --dir: App directory
+* -m, --models: List of folders storing the ranked models
+* -p, --pred: Predictor to use
+
+For example:
 
 ```bash
 ./extract.py --dir ebolacare --models ../models --pred nnet
 ```
 
-The models folder needs to contain a file named ranking.txt resulting from running rank_models.py.
+Note that the models folder needs to contain a file named ranking.txt resulting from running rank_models.py. Also, only the nnet or lreg predictors can be used, since the ones based on scikit-learn need the fortran compiler to work for android, and this is [quite difficult](http://stackoverflow.com/questions/22544990/compiling-scipy-to-android-has-it-been-done-any-help-on-how-to-compile-the-fo) to get to work properly.
 
 3) Build app for android
 
 ```bash
-./build.py --dir evdcare --build release 
+./build.py --dir ebolacare --build release 
 ```
 The directory containing the app files is specified with the argument --dir, while the build options with --build. 
 
