@@ -19,7 +19,7 @@ https://github.com/kivy/python-for-android/issues/306
 2) Build app for android
 
 ```bash
-./buildapp.py --dir evdcare --build release 
+./build.py --dir evdcare --build release 
 ```
 The directory containing the app files is specified with the argument --dir, while the build options with --build. 
 
