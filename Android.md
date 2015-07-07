@@ -1,7 +1,7 @@
 ###Preparation
 
 These instructions assume you are on Linux (tested on Ubuntu 12.04) when building Android apps.
-Start by [kivy](http://kivy.org) and install [python for android](https://github.com/kivy/python-for-android), as detailed in [this guide](http://kivy.org/docs/guide/packaging-android.html#packaging-your-application-into-apk).
+Start by installing [kivy](http://kivy.org) and [python for android](https://github.com/kivy/python-for-android), as detailed in [this guide](http://kivy.org/docs/guide/packaging-android.html#packaging-your-application-into-apk).
 
 Before building the python-for-android distribution, do the following:
 
