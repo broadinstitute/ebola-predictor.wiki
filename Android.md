@@ -16,7 +16,24 @@ VERSION_kivy=${VERSION_kivy:-master}
 https://github.com/kivy/python-for-android/issues/306
 4. No need to set the P4A_kivy_DIR environment variable if the python-for-android and kivy repos are inside the same parent folder
 
-2) Build app for android
+2) Extract the models to package in the app
+
+```bash
+extract.py [-h] [-d DIR] [-m MODELS] [-p PRED]
+```
+* -h, --help            show this help message and exit
+* -d DIR, --dir DIR     App directory
+* -m MODELS, --models MODELS
+                        List of folders storing the ranked models
+* -p PRED, --pred PRED  Predictor to use
+
+```bash
+./extract.py --dir ebolacare --models ../models --pred nnet
+```
+
+The models folder needs to contain a file named ranking.txt resulting from running rank_models.py.
+
+3) Build app for android
 
 ```bash
 ./build.py --dir evdcare --build release 
