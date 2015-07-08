@@ -42,6 +42,14 @@ For example:
 
 Note that the models folder needs to contain a file named ranking.txt resulting from running rank_models.py. Also, only the nnet or lreg predictors can be used, since the ones based on scikit-learn need the fortran compiler to work for android, and this is [quite difficult](http://stackoverflow.com/questions/22544990/compiling-scipy-to-android-has-it-been-done-any-help-on-how-to-compile-the-fo) to get to work properly.
 
+###Testing apps
+
+The apps can be tested as a native application on the desktop by using the run.py script, and simply passing the folder containing the app files:
+
+```bash
+run.py --dir ebolacare
+```
+
 ###Build apps
 
 The build.py script does all the steps for you:
