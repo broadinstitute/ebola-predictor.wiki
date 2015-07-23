@@ -23,6 +23,7 @@ This wiki covers several elements of the Predictor Pipeline, ranging from quick 
 * [Aggregated scores](Aggregated scores)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
+* [Testing for MCAR](Testing-for-MCAR)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
 
