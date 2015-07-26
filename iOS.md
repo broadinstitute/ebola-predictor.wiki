@@ -43,7 +43,7 @@ The apps can be tested as a native application on the desktop by using the run.p
 run.py --dir ebolacare
 ```
 
-Testing the app on Mac OSX requires [PyGame](http://www.pygame.org/), which is not easy to install if one is not using the system Python. Some steps that worked with [Anaconda Python](https://store.continuum.io/cshop/anaconda/) on Mac OSX 10.9.5 are [the following](Build-PyGame).
+Testing the app on Mac OSX requires [PyGame](http://www.pygame.org/), which is not easy to install if one is not using the system Python. Installation steps that worked with [Anaconda Python](https://store.continuum.io/cshop/anaconda/) on Mac OSX 10.9.5 are available [here](Build-PyGame).
 
 ###Build apps
 
