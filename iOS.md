@@ -56,4 +56,4 @@ build.py [-h] [-d DIR] [-b BUILD]
 * -d, --dir: Directory containing the app source code and other resources
 * -b, --build: Currently ignored when building for iOS
 
-The settings.cfg file must contain a line starting with kivy-ios=... and pointing to the folder where kivy-ios was installed. If the build script runs successfully, it will generate an XCode project inside the kivy-ios folder, that can then be opened to build the app for iOS.
+The settings.cfg file must contain a line starting with kivy-ios=... and pointing to the folder where kivy-ios was installed. If the build script runs successfully, it will generate an XCode project inside the kivy-ios folder, which can then be opened to build the app for iOS.
