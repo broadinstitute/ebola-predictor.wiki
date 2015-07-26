@@ -71,6 +71,8 @@ The directory containing the app files is specified with the argument --dir, whi
 
 The build options are either release or debug. The app can be installed directly if build in debug mode, by using the following argument "debug installd" (don't forget the quotation marks). 
 
+The build script reads the settings.cfg file looking for a line starting with python-for-android=... and pointing to the folder where python-for-android was installed.
+
 ####Signing Android apps
 
 First of all, create the keystore:
