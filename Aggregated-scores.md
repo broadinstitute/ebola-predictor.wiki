@@ -4,6 +4,7 @@ Using the batch mode one can generate several parametrizations of the same model
 aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
                           [-rank RANKING_FILE] [-out OUTPUT_FILE]
                           [-s SCORES] [-extra EXTRA_TESTS] [-x EXCLUDE]
+                          [-c CONFIDENCE] [-i ITERATIONS] [-b]      
 ```
 
 * -mode, --index_mode: Indexing mode, either PRED or IMP
@@ -13,6 +14,9 @@ aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -s, --scores: List of scores to compute, comma separated and from: precision, recall, f1, brier, auc
 * -extra, --extra_tests: Extra tests to include a prediction in the plot, comma separated
 * -x, --exclude: Predictors to exclude from analysis
+* -c, --confidence: Confidence to use in the bootstrap intervals
+* -i, --iterations: Confidence to use in the bootstrap intervals
+* -b, --bootstrap: Use bootstrap to generate confidence intervals
 
 An example of use would be:
 
