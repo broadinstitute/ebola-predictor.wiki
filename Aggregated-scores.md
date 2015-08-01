@@ -32,3 +32,4 @@ The supported scores are the following:
 * [Brier score](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.brier_score_loss.html)
 * [AUC score](http://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)
 
+[Bootstrapping](http://stackoverflow.com/a/19132400) can be used to determine confidence intervals of the different scores, by setting the confidence value and the number of bootstrap iterations.
