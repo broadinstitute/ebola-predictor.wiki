@@ -20,7 +20,8 @@ This wiki covers several elements of the Predictor Pipeline, ranging from quick 
 * [6. Batch options](6.-Batch-options)
 
 ###Advanced
-* [Aggregated scores](Aggregated scores)
+* [Aggregated scores](Aggregated-scores)
+* [Optimism-corrected scores](Optimism-corrected-scores)
 * [Adding variables](Adding-variables)
 * [PCA transformation](PCA-transformation)
 * [Testing for MCAR](Testing-for-MCAR)
