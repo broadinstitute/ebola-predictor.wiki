@@ -25,5 +25,5 @@ optimistic_scores.py [-mode INDEX_MODE] [-B BASE_DIR]
                         Number of bootstrap iterations
 
 ```bash
-python utils/optimistic_scores.py -mode PRED -rank out/ranking-pcr.txt -out out/predictors-optimistic-scores-pcr.tsv -s precision,recall,f1,brauer,auc -i 5
+python utils/optimistic_scores.py -mode PRED -rank out/ranking-pcr.txt -out out/predictors-optimistic-scores-pcr.tsv -s precision,recall,f1,brier,auc -i 5
 ```
