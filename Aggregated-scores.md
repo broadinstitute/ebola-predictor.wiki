@@ -15,7 +15,7 @@ aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -extra, --extra_tests: Extra tests to include a prediction in the plot, comma separated
 * -x, --exclude: Predictors to exclude from analysis
 * -c, --confidence: Confidence to use in the bootstrap intervals
-* -i, --iterations: Confidence to use in the bootstrap intervals
+* -i, --iterations: Number of bootstrap iterations
 * -b, --bootstrap: Use bootstrap to generate confidence intervals
 
 An example of use would be:
