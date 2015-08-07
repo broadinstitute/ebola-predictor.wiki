@@ -3,14 +3,15 @@ Using the batch mode one can generate several parametrizations of the same model
 ```bash
 aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
                           [-rank RANKING_FILE] [-out OUTPUT_FILE]
-                          [-s SCORES] [-extra EXTRA_TESTS] [-x EXCLUDE]
-                          [-c CONFIDENCE] [-i ITERATIONS] [-b]      
+                          [-s SCORES] [-f1 F1_MIN] [-extra EXTRA_TESTS] 
+                          [-x EXCLUDE] [-c CONFIDENCE] [-i ITERATIONS] [-b]      
 ```
 
 * -mode, --index_mode: Indexing mode, either PRED or IMP
 * -B, --base_dir: Base folder
 * -rank, --ranking_file: Ranking file
 * -out, --output_file: Output file
+* -f1, --f1_min: Minimum F1-score of predictors to include (0.9 by default)
 * -s, --scores: List of scores to compute, comma separated and from: precision, recall, f1, brier, auc
 * -extra, --extra_tests: Extra tests to include a prediction in the plot, comma separated
 * -x, --exclude: Predictors to exclude from analysis
@@ -21,7 +22,7 @@ aggregated_scores.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 An example of use would be:
 
 ```bash
-python utils/aggregated_scores.py -mode PRED -rank out/ranking-nopcr.txt -out out/predictors-over90-scores-nopcr.tsv -s f1,auc
+python utils/aggregated_scores.py -mode PRED -rank out/ranking-pcr.txt -out out/predictors-over90-scores-pcr.tsv -s f1,auc
 ```
 
 The supported scores are the following:
