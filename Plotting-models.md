@@ -70,8 +70,8 @@ The average [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_charact
 ```bash
 ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
                     [-rank RANKING_FILE] [-pdf PDF_FILE]
-                    [-extra EXTRA_TESTS] [-x EXCLUDE] [-op OPACITY]
-                    [-col COLUMNS]
+                    [-extra EXTRA_TESTS] [-x EXCLUDE] [-f1 F1_MIN]
+                    [-op OPACITY] [-w WEIGHT] [-col COLUMNS]
 ```
 
 * -mode, --index_mode: The indexing mode used to group data points, either PRED (predictor) or IMP (imputation). In the predictor mode, the models are grouped by the predictor algorithm, while in the imputation mode, the are grouped by the imputation algorithm, which needs to be indicated in the path of the model data.
@@ -80,8 +80,9 @@ ranking_roc.py [-h] [-mode INDEX_MODE] [-B BASE_DIR]
 * -pdf, --pdf_file: The output pdf file with the resulting ROC plots.
 * -extra, --extra_tests: Additional strings used as extra test to include a model in the ROC plot, these are searched in the model's path.
 * -x, --exclude: List of predictors to exclude from plots
+* -f1, --f1_min: Minimum F1-score of predictors to include
+* -op, --opacity: Opacity of data points
 * -w, --weight: Line weight
-* -op, --opacity: Opacity of data points (between 0 and 255)
 * -col, --columns: Number of label columns, 0 for no labels
 
 An example of use would be:
