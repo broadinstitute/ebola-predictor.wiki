@@ -17,7 +17,7 @@ This information can be parsed by the ranking_scatter.py script to generate a sc
 ```bash
 ranking_scatter.py  [-h] [-mode INDEX_MODE] [-rank RANKING_FILE]
                          [-pdf PDF_FILE] [-extra EXTRA_TESTS]
-                         [-pred PRED_FILE] [-count COUNT_FILE]  [-f1 F1_MIN]
+                         [-pred PRED_FILE] [-count COUNT_FILE] [-f1 F1_MIN]
                          [-op OPACITY] [-col COLUMNS] [-r RADIUS] [-x EXCLUDE]
 ```
 
