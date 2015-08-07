@@ -1,4 +1,4 @@
-[Bootstrap methods](https://en.wikipedia.org/wiki/Bootstrapping_(statistics)) allow to estimate the optimistic bias (the difference between the performance of the predictors on the training data and new samples). The pipeline provides a script to estimate this bias on 5 different performance scores (
+[Bootstrap methods](https://en.wikipedia.org/wiki/Bootstrapping_(statistics)) allow to estimate the optimistic bias (the difference between the performance of the predictors on the training data and new samples). The pipeline provides a script to estimate this bias on 5 different performance scores (precision, recall, F1, Brier, AUC), using the method described by [Harrell et al](http://www.unt.edu/rss/class/Jon/MiscDocs/Harrell_1996.pdf).
 
 ```bash
 optimistic_scores.py [-mode INDEX_MODE] [-B BASE_DIR]
