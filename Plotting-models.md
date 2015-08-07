@@ -17,8 +17,8 @@ This information can be parsed by the ranking_scatter.py script to generate a sc
 ```bash
 ranking_scatter.py  [-h] [-mode INDEX_MODE] [-rank RANKING_FILE]
                          [-pdf PDF_FILE] [-extra EXTRA_TESTS]
-                         [-pred PRED_FILE] [-count COUNT_FILE] [-op OPACITY]
-                         [-col COLUMNS] [-r RADIUS] [-x EXCLUDE]
+                         [-pred PRED_FILE] [-count COUNT_FILE]  [-f1 F1_MIN]
+                         [-op OPACITY] [-col COLUMNS] [-r RADIUS] [-x EXCLUDE]
 ```
 
 * -mode, --index_mode: The indexing mode used to group data points, either PRED (predictor) or IMP (imputation). In the predictor mode, the models are grouped by the predictor algorithm, while in the imputation mode, the are grouped by the imputation algorithm, which needs to be indicated in the path of the model data.
@@ -27,6 +27,7 @@ ranking_scatter.py  [-h] [-mode INDEX_MODE] [-rank RANKING_FILE]
 * -extra, --extra_tests: Additional strings used as extra test to include a model in the scatter plot, these are searched in the model's path.
 * -pred, --pred_file: A clean up version of the ranking is saved into this file in tsv format, only including the models with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
 * -count, --count_file: This file contains the counts each input variable appears in all the ranked models with a mean F1-score higher than 0.9 and standard deviation greater than 0.05.
+* -f1, --f1_min: Minimum F1-score of predictors to include
 * -op, --opacity: Opacity of data points (between 0 and 255)
 * -col, --columns: Number of label columns, 0 for no labels
 * -r, --radius: Radius of data points, if 0 the radius is proportional to the number of variables in the model.
