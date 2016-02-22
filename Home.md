@@ -27,6 +27,7 @@ This wiki covers several elements of the Predictor Pipeline, ranging from quick 
 * [Testing for MCAR](Testing-for-MCAR)
 * [Custom modules](Custom-modules)
 * [Custom predictors](Custom-predictors)
+* [Generalized Linear Models](Generalized-Linear-Models)
 
 ###Exporting models
 We use [Kivy](http://kivy.org/) to export selected predictors as mobile apps for Android and iOS.
